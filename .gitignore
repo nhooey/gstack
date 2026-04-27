@@ -1,6 +1,10 @@
 .env
 node_modules/
 dist/
+
+# Nix build symlinks (created by `nix build`)
+/result
+/result-*
 browse/dist/
 design/dist/
 make-pdf/dist/
